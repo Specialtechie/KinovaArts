@@ -25,7 +25,9 @@ export default async function Home() {
             <a href="#story" className="btn-ghost">Our craft, our sourcing</a>
           </div>
         </div>
-        <BannerSlider banners={banners} />
+        <div className="hidden md:block">
+          <BannerSlider banners={banners} />
+        </div>
       </section>
 
       <BannerRow banners={banners} />
