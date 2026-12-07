@@ -8,6 +8,7 @@ import Providers from '@/components/Providers';
 import type { ExchangeRates } from '@/components/CurrencyProvider';
 import Chrome from '@/components/Chrome';
 import Footer from '@/components/Footer';
+import { SITE_URL } from '@/lib/site';
 
 const fraunces = Fraunces({ subsets: ['latin'], variable: '--font-fraunces', display: 'swap' });
 const work = Work_Sans({ subsets: ['latin'], variable: '--font-work', display: 'swap' });
@@ -17,6 +18,7 @@ const plex = IBM_Plex_Mono({ subsets: ['latin'], weight: ['400', '500'], variabl
 export const dynamic = 'force-dynamic';
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: { default: 'Kinova Arts', template: '%s · Kinova Arts' },
   description: 'A curated destination for hand-made African art, furniture, and craft.',
 };

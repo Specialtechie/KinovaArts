@@ -135,6 +135,13 @@ class CatalogController extends Controller
         ]);
     }
 
+    public function pageIndex()
+    {
+        return response()->json(
+            Page::query()->select(['slug', 'updated_at'])->orderBy('slug')->get()
+        );
+    }
+
     public function pageShow(string $slug)
     {
         return response()->json(Page::where('slug', $slug)->firstOrFail());

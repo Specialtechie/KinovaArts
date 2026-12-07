@@ -253,6 +253,11 @@ class StoreApiTest extends TestCase
         $seeder->run();
 
         $this->assertDatabaseCount('pages', 6);
+        $this->getJson('/api/pages')
+            ->assertOk()
+            ->assertJsonCount(6)
+            ->assertJsonStructure([['slug', 'updated_at']]);
+
         $this->getJson('/api/pages/faq')
             ->assertOk()
             ->assertJsonPath('title', 'Frequently Asked Questions')

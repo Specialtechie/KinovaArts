@@ -51,6 +51,10 @@ The backend's `FRONTEND_URL` should be `http://localhost:3000`. Local setup deta
 6. Paystack dashboard: no callback change needed (the callback is sent with every payment). The webhook URL stays `https://<your-app>.laravel.cloud/webhooks/paystack`
 7. When you add your own domain in Vercel, add it to `FRONTEND_URL` too
 
+## Search indexing
+
+The storefront exposes its sitemap at `https://www.kinovaarts.com.ng/sitemap.xml` and references it from `/robots.txt`. Submit the sitemap URL in Google Search Console after the production domain is live.
+
 ## How it fits together
 
 | Piece | How |

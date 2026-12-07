@@ -27,6 +27,7 @@ Route::get('/products/{slug}', [CatalogController::class, 'productShow']);
 Route::get('/categories', [CatalogController::class, 'categoryIndex']);
 Route::get('/collections', [CatalogController::class, 'collectionIndex']);
 Route::get('/collections/{slug}', [CatalogController::class, 'collectionShow']);
+Route::get('/pages', [CatalogController::class, 'pageIndex']);
 Route::get('/pages/{slug}', [CatalogController::class, 'pageShow']);
 
 /* ---------- Public actions ---------- */
